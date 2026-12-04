@@ -1,16 +1,16 @@
 {
   "rows": {
     "steam": 4477042,
-    "reddit": 1671584,
+    "reddit": 2030292,
     "reddit_other": 89956,
     "discourse": 640110,
     "mastodon": 463849,
     "hackernews": 194231,
     "bluesky": 174536,
     "stackexchange": 62448,
-    "itch": 117538,
+    "itch": 278014,
     "deviantart": 33184,
-    "civitai": 3450026,
+    "civitai": 8840565,
     "aibooru": 186735
   },
   "disclosure": {
@@ -18,18 +18,19 @@
     "steam|mixed": 81833,
     "steam|verified_nonuse": 124441,
     "steam|unknown": 8661,
-    "reddit|unknown": 1671584,
+    "reddit|unknown": 2030292,
     "reddit_other|unknown": 89956,
     "discourse|unknown": 640110,
     "mastodon|unknown": 463849,
     "hackernews|unknown": 194231,
     "bluesky|unknown": 174536,
     "stackexchange|unknown": 62448,
-    "itch|disclosed": 40096,
-    "itch|verified_nonuse": 77442,
+    "itch|disclosed": 48450,
+    "itch|verified_nonuse": 229563,
     "deviantart|disclosed": 33184,
-    "civitai|disclosed": 3450026,
-    "aibooru|disclosed": 186735
+    "civitai|disclosed": 8840565,
+    "aibooru|disclosed": 186735,
+    "itch|mixed": 1
   },
   "reactions": {
     "steam|reject_ethics": 3194,
@@ -84,6 +85,7 @@
     "stackexchange": 60475,
     "itch": 117314
   },
-  "rows_total": 11561239,
-  "method": "keyword reactions; disclosure from creator text or catalog"
+  "rows_total": 17470962,
+  "method": "keyword reactions; disclosure from creator text or catalog",
+  "note": "Includes records crawled after the 2026-11-29 snapshot."
 }
